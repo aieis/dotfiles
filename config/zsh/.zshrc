@@ -38,10 +38,10 @@ LS_COLORS=$LS_COLORS:'di=0;35:' ; export LS_COLORS
 ### --- Aliases --- ###
 alias ls='ls --color=auto'
 alias dotfiles='/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
-alias ec='/usr/bin/emacsclient -c -n -a ""'
-alias ecn='/usr/bin/emacsclient -n -a ""'
-alias ect='/usr/bin/emacsclient -t -a ""'
-export EDITOR='/usr/bin/emacsclient -c -a ""'
+alias ec='emacsclient -c -n -a ""'
+alias ecn='emacsclient -n -a ""'
+alias ect='emacsclient -t -a ""'
+export EDITOR='emacsclient -c -a ""'
 export CONFIGDIR="$HOME/.config"
 export SHOTS="$HOME/Libraries/shots"
 export notes="$HOME/documents/notes"
