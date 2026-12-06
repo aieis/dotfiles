@@ -1,5 +1,12 @@
+config/niri/dms/alttab.kdl
+config/niri/dms/layout.kdl
+config/niri/dms/windowrules.kdl
 config/niri/dms/outputs.kdl
 config/niri/local.kdl
+
+config/environment.d/10-home-manager.conf
+config/niri/dms/input.kdl
+
 config/zsh/#.zshrc#
 config/zsh/.zcompdump
 config/alacritty/dank-theme.toml
