@@ -285,5 +285,7 @@ include "dms/outputs.kdl"
 include "dms/cursor.kdl"
 
 include "./dms/windowrules.kdl"
+include "./windows.kdl"
+
 // Include local
 include "./local.kdl"
